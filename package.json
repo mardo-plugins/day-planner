@@ -1,0 +1,6 @@
+{
+  "name": "mardo-day-planner",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node test/run.mjs && node test/edge-cases.test.mjs && node test/property.test.mjs" }
+}

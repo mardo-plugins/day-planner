@@ -1,0 +1,28 @@
+{
+  "id": "mardo.day-planner",
+  "name": "Day Planner",
+  "version": "0.9.0",
+  "api": 1,
+  "minMardo": "1.2.8",
+  "main": "main.js",
+  "description": "Plan a Markdown day on a timeline, spot conflicts, shift blocks and export an iCalendar file.",
+  "scope": "editor",
+  "documents": ["*.md", "*.markdown", "*.mdown"],
+  "permissions": ["edit"],
+  "commands": [
+    {"id": "toggle", "title": "Day Planner · Toggle timeline"},
+    {"id": "shift", "title": "Day Planner · Shift selection or remaining blocks…"},
+    {"id": "export", "title": "Day Planner · Export day as iCalendar…"},
+    {"id": "cascade", "title": "Day Planner · Delay a block and resolve overlaps…"},
+    {"id": "schedule", "title": "Day Planner · Export text timeline"}
+  ],
+  "settings": [
+    {"id": "dayStartHour", "title": "Start hour (0–23)", "type": "number", "default": 8},
+    {"id": "dayEndHour", "title": "End hour (0–24, may cross midnight)", "type": "number", "default": 18},
+    {"id": "defaultBlockMinutes", "title": "Default block length in minutes", "type": "number", "default": 30},
+    {"id": "minFreeMinutes", "title": "Minimum free time in minutes", "type": "number", "default": 45},
+    {"id": "showCompleted", "title": "Show completed blocks", "type": "boolean", "default": true},
+    {"id": "heading", "title": "Schedule heading (blank scans the note)", "type": "text", "default": ""},
+    {"id": "breakMinutes", "title": "Daily break budget in minutes", "type": "number", "default": 0}
+  ]
+}
